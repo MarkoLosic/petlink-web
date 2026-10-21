@@ -79,6 +79,44 @@ function seoBlock(lang) {
   ].join('\n  ');
 }
 
+// ---------------------------------------------------------------
+// SEO blok za pravne stranice (privacy.html, terms.html)
+// Naslov i opis se čitaju iz postojećeg bloka (srpski); jedan URL važi
+// za sve jezike (?lang=), pa nema hreflang alternativa.
+// ---------------------------------------------------------------
+const LEGAL_PAGES = ['privacy.html', 'terms.html'];
+
+function legalSeoBlock(page, html) {
+  const block = html.match(SEO_BLOCK)?.[0];
+  if (!block) throw new Error(`U ${page} nedostaju markeri <!-- SEO:START --> / <!-- SEO:END -->`);
+  const { document } = parseHTML(`<html><head>${block}</head></html>`);
+  const title = document.querySelector('title').textContent.trim();
+  const desc = document.querySelector('meta[name="description"]').getAttribute('content');
+  const url = SITE + page;
+  const image = `${SITE}assets/og/og-sr.jpg`;
+
+  return [
+    '<!-- SEO:START -->',
+    `<title>${esc(title)}</title>`,
+    `<meta name="description" content="${esc(desc)}" />`,
+    `<link rel="canonical" href="${url}" />`,
+    '<meta property="og:type" content="website" />',
+    '<meta property="og:site_name" content="PetLink" />',
+    `<meta property="og:url" content="${url}" />`,
+    `<meta property="og:title" content="${esc(title)}" />`,
+    `<meta property="og:description" content="${esc(desc)}" />`,
+    `<meta property="og:image" content="${image}" />`,
+    '<meta property="og:image:width" content="1200" />',
+    '<meta property="og:image:height" content="630" />',
+    `<meta property="og:locale" content="${LANGUAGES.sr.ogLocale}" />`,
+    '<meta name="twitter:card" content="summary_large_image" />',
+    `<meta name="twitter:title" content="${esc(title)}" />`,
+    `<meta name="twitter:description" content="${esc(desc)}" />`,
+    `<meta name="twitter:image" content="${image}" />`,
+    '<!-- SEO:END -->',
+  ].join('\n  ');
+}
+
 const setLegalLang = (document, lang) => document.querySelectorAll('a[data-legal-link]').forEach((a) => {
   a.setAttribute('href', a.getAttribute('href').split('?')[0] + '?lang=' + lang);
 });
@@ -141,6 +179,11 @@ for (const lang of Object.keys(LANGUAGES).filter((l) => l !== 'sr')) {
   fs.writeFileSync(LANGUAGES[lang].path + 'index.html', translatedPage(lang));
 }
 
+for (const page of LEGAL_PAGES) {
+  const html = fs.readFileSync(page, 'utf8');
+  fs.writeFileSync(page, html.replace(SEO_BLOCK, legalSeoBlock(page, html)));
+}
+
 const today = new Date().toISOString().slice(0, 10);
 const alternates = Object.keys(LANGUAGES)
   .map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${pageUrl(l)}"/>`)
@@ -153,6 +196,10 @@ ${Object.keys(LANGUAGES).map((l) => `  <url>
     <lastmod>${today}</lastmod>
 ${alternates}
   </url>`).join('\n')}
+${LEGAL_PAGES.map((p) => `  <url>
+    <loc>${SITE}${p}</loc>
+    <lastmod>${today}</lastmod>
+  </url>`).join('\n')}
 </urlset>
 `);
 
@@ -162,4 +209,4 @@ Allow: /
 Sitemap: ${SITE}sitemap.xml
 `);
 
-console.log(`pages: ${Object.keys(LANGUAGES).join(', ')} + sitemap.xml + robots.txt`);
+console.log(`pages: ${Object.keys(LANGUAGES).join(', ')} + ${LEGAL_PAGES.join(', ')} (SEO) + sitemap.xml + robots.txt`);

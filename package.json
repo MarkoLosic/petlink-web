@@ -2,8 +2,9 @@
   "name": "petlink-web",
   "private": true,
   "scripts": {
-    "build": "npm run icons && npm run pages && npm run fonts && npm run css",
+    "build": "npm run icons && npm run qr && npm run pages && npm run fonts && npm run css",
     "icons": "node scripts/build-icons.mjs",
+    "qr": "node scripts/build-qr.mjs",
     "pages": "node scripts/build-pages.mjs",
     "fonts": "node scripts/copy-fonts.mjs",
     "css": "tailwindcss -i src/styles.css -o assets/styles.css --minify",
@@ -16,6 +17,7 @@
     "@fontsource/poppins": "^5.3.0",
     "@phosphor-icons/core": "^2.1.1",
     "linkedom": "^0.18.13",
+    "qrcode": "^1.5.4",
     "tailwindcss": "^3.4.16"
   }
 }

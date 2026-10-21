@@ -48,6 +48,9 @@
   <!-- SEO:END -->
   <meta name="theme-color" content="#F97316">
 
+  <!-- Oznaka da JS radi: tek tada se sekcije skrivaju za scroll animaciju (.js .reveal u src/styles.css) -->
+  <script>document.documentElement.classList.add('js');</script>
+
   <!-- Samo na korenskoj (srpskoj) stranici: prvi put preusmeri na jezik
        iz starog ?lang= linka, ranije izabran jezik ili jezik browsera.
        Na /hr/, /bs/, /en/ build uklanja ovu skriptu. Botove ne preusmeravamo
@@ -68,7 +71,7 @@
        ============================================================ -->
   <link rel="preload" href="../assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin="">
   <link rel="preload" href="../assets/fonts/poppins-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin="">
-  <link rel="stylesheet" href="../assets/styles.css?v=1">
+  <link rel="stylesheet" href="../assets/styles.css?v=2">
 </head>
 
 <!--
@@ -126,10 +129,10 @@
             <svg class="icon h-4 w-4 text-ink/40" aria-hidden="true"><use href="#i-caret-down" /></svg>
           </button>
           <ul id="lang-menu" class="absolute right-0 mt-2 hidden w-44 space-y-1 rounded-2xl bg-white p-2 text-sm shadow-soft">
-            <li><a href="../" hreflang="sr-Latn" data-lang="sr" class="lang-option flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left transition hover:bg-brand-50"><span class="w-6 font-semibold text-ink/40">SR</span> Srpski</a></li>
-            <li><a href="../hr/" hreflang="hr" data-lang="hr" class="lang-option flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left transition hover:bg-brand-50"><span class="w-6 font-semibold text-ink/40">HR</span> Hrvatski</a></li>
-            <li><a href="../bs/" hreflang="bs" data-lang="bs" class="lang-option flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left transition hover:bg-brand-50"><span class="w-6 font-semibold text-ink/40">BS</span> Bosanski</a></li>
-            <li><a aria-current="true" href="../en/" hreflang="en" data-lang="en" class="lang-option flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left transition hover:bg-brand-50 bg-brand-50 font-semibold text-brand-700"><span class="w-6 font-semibold text-ink/40">EN</span> English</a></li>
+            <li><a href="../" hreflang="sr-Latn" data-lang="sr" class="lang-option flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left transition hover:bg-brand-50"><span class="w-6 font-semibold text-ink/60">SR</span> Srpski</a></li>
+            <li><a href="../hr/" hreflang="hr" data-lang="hr" class="lang-option flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left transition hover:bg-brand-50"><span class="w-6 font-semibold text-ink/60">HR</span> Hrvatski</a></li>
+            <li><a href="../bs/" hreflang="bs" data-lang="bs" class="lang-option flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left transition hover:bg-brand-50"><span class="w-6 font-semibold text-ink/60">BS</span> Bosanski</a></li>
+            <li><a aria-current="true" href="../en/" hreflang="en" data-lang="en" class="lang-option flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left transition hover:bg-brand-50 bg-brand-50 font-semibold text-brand-700"><span class="w-6 font-semibold text-ink/60">EN</span> English</a></li>
           </ul>
         </div>
 
@@ -203,7 +206,7 @@
             </a>
           </div>
 
-          <ul class="mt-10 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-ink/60 lg:justify-start">
+          <ul class="mt-10 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-ink/70 lg:justify-start">
             <li class="flex items-center gap-1.5"><svg class="icon h-4 w-4 text-accent-500" aria-hidden="true"><use href="#i-check-circle" /></svg> <span data-i18n="hero.free">Free</span></li>
             <li class="flex items-center gap-1.5"><svg class="icon h-4 w-4 text-accent-500" aria-hidden="true"><use href="#i-check-circle" /></svg> <span data-i18n="hero.langs">Available in 4 languages</span></li>
             <li class="flex items-center gap-1.5"><svg class="icon h-4 w-4 text-accent-500" aria-hidden="true"><use href="#i-check-circle" /></svg> <span data-i18n="hero.google">Sign in with Google</span></li>
@@ -265,11 +268,11 @@
           <!-- Plutajuće "notifikacije" oko telefona -->
           <div class="animate-float-slow absolute -left-2 top-16 hidden items-center gap-3 rounded-2xl bg-white p-3 pr-5 shadow-soft sm:flex lg:-left-6">
             <span class="grid h-10 w-10 place-items-center rounded-xl bg-brand-100 text-brand-600"><svg class="icon h-5 w-5" aria-hidden="true"><use href="#i-syringe" /></svg></span>
-            <span class="text-sm leading-tight"><span data-i18n="float.vax" class="block font-semibold">Vaccine tomorrow</span><span data-i18n="float.vaxSub" class="text-ink/50">Max · rabies</span></span>
+            <span class="text-sm leading-tight"><span data-i18n="float.vax" class="block font-semibold">Vaccine tomorrow</span><span data-i18n="float.vaxSub" class="text-ink/60">Max · rabies</span></span>
           </div>
           <div class="animate-float-slow absolute -right-2 bottom-24 hidden items-center gap-3 rounded-2xl bg-white p-3 pr-5 shadow-soft sm:flex lg:-right-4" style="animation-delay: 1.5s">
             <span class="grid h-10 w-10 place-items-center rounded-xl bg-accent-100 text-accent-600"><svg class="icon h-5 w-5" aria-hidden="true"><use href="#i-map-pin" /></svg></span>
-            <span class="text-sm leading-tight"><span data-i18n="float.sight" class="block font-semibold">New sighting reported</span><span data-i18n="float.sightSub" class="text-ink/50">2 min ago · 800 m</span></span>
+            <span class="text-sm leading-tight"><span data-i18n="float.sight" class="block font-semibold">New sighting reported</span><span data-i18n="float.sightSub" class="text-ink/60">2 min ago · 800 m</span></span>
           </div>
         </div>
       </div>
@@ -416,7 +419,7 @@
             <li class="flex items-start gap-3"><span class="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-white text-brand-600 shadow-soft"><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-gift" /></svg></span><span data-i18n="ai.b3" class="pt-1.5 font-semibold">5 free questions every day</span></li>
             <li class="flex items-start gap-3"><span class="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-white text-accent-600 shadow-soft"><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-translate" /></svg></span><span data-i18n="ai.b4" class="pt-1.5">Answers in Serbian, Croatian, Bosnian or English</span></li>
           </ul>
-          <p class="mt-8 flex items-center gap-2 text-sm text-ink/50"><svg class="icon h-4 w-4 shrink-0" aria-hidden="true"><use href="#i-stethoscope" /></svg> <span data-i18n="ai.note">AI advice doesn’t replace a visit to the vet.</span></p>
+          <p class="mt-8 flex items-center gap-2 text-sm text-ink/70"><svg class="icon h-4 w-4 shrink-0" aria-hidden="true"><use href="#i-stethoscope" /></svg> <span data-i18n="ai.note">AI advice doesn’t replace a visit to the vet.</span></p>
         </div>
       </div>
     </section>
@@ -655,7 +658,7 @@
             <blockquote data-i18n="t1.quote" class="mt-4 text-ink/80">“I finally don’t forget vaccines. The notification comes a few days early and I just book the vet.”</blockquote>
             <figcaption class="mt-6 flex items-center gap-3">
               <span class="grid h-10 w-10 place-items-center rounded-full bg-brand-100 font-semibold text-brand-700">J</span>
-              <span><span class="block font-semibold">Jelena</span><span data-i18n="t1.role" class="text-sm text-ink/50">cat owner</span></span>
+              <span><span class="block font-semibold">Jelena</span><span data-i18n="t1.role" class="text-sm text-ink/60">cat owner</span></span>
             </figcaption>
           </figure>
 
@@ -666,7 +669,7 @@
             <blockquote data-i18n="t2.quote" class="mt-4 text-ink/80">“My dog ran off during fireworks. Within an hour, someone pinned on the map where they’d seen him.”</blockquote>
             <figcaption class="mt-6 flex items-center gap-3">
               <span class="grid h-10 w-10 place-items-center rounded-full bg-accent-100 font-semibold text-accent-700">S</span>
-              <span><span class="block font-semibold">Stefan</span><span data-i18n="t2.role" class="text-sm text-ink/50">dog owner</span></span>
+              <span><span class="block font-semibold">Stefan</span><span data-i18n="t2.role" class="text-sm text-ink/60">dog owner</span></span>
             </figcaption>
           </figure>
 
@@ -677,7 +680,7 @@
             <blockquote data-i18n="t3.quote" class="mt-4 text-ink/80">“My dog’s whole record is on my phone. At the vet I just open the app.”</blockquote>
             <figcaption class="mt-6 flex items-center gap-3">
               <span class="grid h-10 w-10 place-items-center rounded-full bg-pink-100 font-semibold text-pink-700">A</span>
-              <span><span class="block font-semibold">Ana</span><span data-i18n="t3.role" class="text-sm text-ink/50">dog owner</span></span>
+              <span><span class="block font-semibold">Ana</span><span data-i18n="t3.role" class="text-sm text-ink/60">dog owner</span></span>
             </figcaption>
           </figure>
         </div>
@@ -713,9 +716,9 @@
             </a>
           </div>
 
-          <!-- QR kod: vodi na Google Play stranicu aplikacije -->
+          <!-- QR kod: vodi na Google Play stranicu aplikacije (assets/qr-play.svg pravi npm run qr) -->
           <div class="mx-auto rounded-3xl bg-white p-4 text-center text-ink shadow-soft">
-            <img src="https://api.qrserver.com/v1/create-qr-code/?size=320x320&margin=0&data=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.markolosic.petlink" alt="QR code to download PetLink from Google Play" data-i18n-alt="cta.qrAlt" width="160" height="160" class="h-40 w-40 rounded-xl bg-brand-50" loading="lazy">
+            <img src="../assets/qr-play.svg" alt="QR code to download PetLink from Google Play" data-i18n-alt="cta.qrAlt" width="160" height="160" class="h-40 w-40 rounded-xl bg-brand-50" loading="lazy">
             <p class="mt-3 flex items-center justify-center gap-1.5 text-sm font-medium text-ink/70"><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-scan" /></svg> <span data-i18n="cta.scan">Scan with your phone</span></p>
           </div>
         </div>
@@ -755,7 +758,7 @@
         </div>
       </div>
     </div>
-    <div class="border-t border-ink/5 py-6 text-center text-sm text-ink/50">
+    <div class="border-t border-ink/5 py-6 text-center text-sm text-ink/60">
       © <span id="year">2026</span> PetLink. <span data-i18n="footer.rights">All rights reserved.</span>
       <span class="mt-1 block text-xs"><span data-i18n="footer.icons">Icons</span>: <a href="https://phosphoricons.com" target="_blank" rel="noopener" class="underline transition hover:text-brand-600">Phosphor Icons</a> (MIT)</span>
     </div>
