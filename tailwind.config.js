@@ -1,7 +1,7 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   // Tailwind pravi CSS samo za klase koje nađe u ovim fajlovima
-  content: ['./index.html', './privacy.html', './terms.html', './assets/legal.js'],
+  content: ['./index.html', './privacy.html', './terms.html', './404.html', './assets/legal.js'],
   theme: {
     extend: {
       fontFamily: {

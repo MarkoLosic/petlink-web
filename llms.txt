@@ -1,0 +1,54 @@
+# PetLink
+
+> Free Android app for dogs and cats: digital health records, vaccine reminders, Pet Alert for lost pets, NFC tags, an AI care assistant and adoption.
+
+PetLink is a free mobile pet care app for dog and cat owners, available on Google Play for Android (an iOS version is not available yet). The app and this website are available in Serbian, Croatian, Bosnian and English. PetLink was created by Marko Lošić. PetLink is not affiliated with the PetLink microchip registry (petlink.net).
+
+## Features
+
+- **Digital health record**: A pet profile with breed, date of birth and microchip number, plus vaccinations, parasite protection and medical history. Test results and documents are always at hand.
+- **Smart reminders**: The app works out when the next vaccine or parasite treatment is due and notifies you in time. You can also add appointments to your calendar.
+- **Pet Alert for lost pets**: Report a missing pet with one tap and every user within 10 km gets a push notification. A poster with a photo and QR code is generated automatically.
+- **Map and sightings**: An interactive map shows active alerts and the places where a pet was last seen. Anyone can drop a pin, call the owner or send them a message.
+- **NFC smart tag**: Write your pet’s profile to an NFC tag. Whoever finds a lost pet just holds their phone to the collar and instantly sees who it belongs to.
+- **Adoption and Love Match**: Browse dogs and cats up for adoption or post your own listing. Love Match finds a breeding partner nearby, with real-time chat with the owner.
+
+## FAQ
+
+### What is PetLink?
+
+PetLink is a free mobile app for dog and cat owners. It keeps your pet's health record (e-Karton) in one place, sends reminders for vaccines and parasite protection, and helps you search for a lost pet (Pet Alert). It also includes an AI care assistant, NFC tags, adoption and Love Match.
+
+### Is PetLink free?
+
+Yes. The app is free and shows no ads. The AI assistant answers 5 free questions every day.
+
+### Where can I download PetLink?
+
+PetLink is available on Google Play for Android phones. An iOS version is not available yet. The app works in English, Serbian, Croatian and Bosnian, and you can sign in with email or your Google account.
+
+### How does Pet Alert work when a pet goes missing?
+
+On your pet's profile, tap “Report missing” and confirm the location. Every PetLink user within 10 km gets a push notification right away, sightings are pinned on the map, and the app automatically creates a poster with a photo and QR code to print and share.
+
+### How does the NFC tag work?
+
+Only a link to your pet's profile is written to the NFC tag, with none of your personal data. Whoever finds your lost pet just taps their phone on the tag and instantly sees who the pet belongs to.
+
+### Does the AI assistant replace a vet?
+
+No. The AI assistant knows your pet's breed and age and gives practical advice on diet, vaccines, activity and behaviour, but it does not replace a visit to the vet. Conversations are not stored on our servers.
+
+### Where is my data stored?
+
+Your main data is stored on servers in the European Union (Ireland). PetLink does not sell your data, and you can permanently delete your account and all data right in the app: Profile → Privacy & Security → “Delete My Account”.
+
+## Links
+
+- [Download on Google Play](https://play.google.com/store/apps/details?id=com.markolosic.petlink)
+- [Website (SR)](https://markolosic.github.io/petlink-web/)
+- [Website (HR)](https://markolosic.github.io/petlink-web/hr/)
+- [Website (BS)](https://markolosic.github.io/petlink-web/bs/)
+- [Website (EN)](https://markolosic.github.io/petlink-web/en/)
+- [Privacy policy](https://markolosic.github.io/petlink-web/privacy.html?lang=en)
+- [Terms of use](https://markolosic.github.io/petlink-web/terms.html?lang=en)
