@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://markolosic.github.io/petlink-web/sitemap.xml
+Sitemap: https://petlink-web-one.vercel.app/sitemap.xml

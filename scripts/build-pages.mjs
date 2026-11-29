@@ -296,7 +296,7 @@ ${Object.entries(LANGUAGES).map(([l, i]) => `- [Website (${i.label})](${pageUrl(
 `);
 
 // ---------------------------------------------------------------
-// 404.html — GitHub Pages ga prikazuje za svaki nepostojeći link.
+// 404.html — Vercel ga prikazuje za svaki nepostojeći link.
 // Putanje su apsolutne jer se stranica servira na bilo kojoj adresi.
 // ---------------------------------------------------------------
 const base = new URL(SITE).pathname;

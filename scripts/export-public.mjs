@@ -1,5 +1,5 @@
 // Kopira gotov sajt u public/ — folder koji Vercel objavljuje.
-// (Sajt živi u korenu repozitorijuma zbog GitHub Pages, a Vercel posle
+// (Sajt živi u korenu repozitorijuma, a Vercel posle
 //  builda traži poseban izlazni folder.)
 //
 // Pokreće se preko: npm run vercel-build (Vercel ga sam pokreće umesto "build")

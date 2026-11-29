@@ -6,7 +6,7 @@ import { LANGUAGES, TRANSLATIONS } from '../../src/i18n.mjs';
 export { LANGUAGES, TRANSLATIONS };
 
 // Ako sajt pređe na svoj domen, promeni samo ovo (sa "/" na kraju)
-export const SITE = 'https://markolosic.github.io/petlink-web/';
+export const SITE = 'https://petlink-web-one.vercel.app/';
 export const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.markolosic.petlink';
 
 export const source = fs.readFileSync('index.html', 'utf8');
