@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://petlink-web-one.vercel.app/sitemap.xml
+Sitemap: https://www.petlink.live/sitemap.xml

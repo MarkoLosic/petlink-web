@@ -46,9 +46,9 @@ Your main data is stored on servers in the European Union (Ireland). PetLink doe
 ## Links
 
 - [Download on Google Play](https://play.google.com/store/apps/details?id=com.markolosic.petlink)
-- [Website (SR)](https://petlink-web-one.vercel.app/)
-- [Website (HR)](https://petlink-web-one.vercel.app/hr/)
-- [Website (BS)](https://petlink-web-one.vercel.app/bs/)
-- [Website (EN)](https://petlink-web-one.vercel.app/en/)
-- [Privacy policy](https://petlink-web-one.vercel.app/privacy.html?lang=en)
-- [Terms of use](https://petlink-web-one.vercel.app/terms.html?lang=en)
+- [Website (SR)](https://www.petlink.live/)
+- [Website (HR)](https://www.petlink.live/hr/)
+- [Website (BS)](https://www.petlink.live/bs/)
+- [Website (EN)](https://www.petlink.live/en/)
+- [Privacy policy](https://www.petlink.live/privacy.html?lang=en)
+- [Terms of use](https://www.petlink.live/terms.html?lang=en)
