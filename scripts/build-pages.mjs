@@ -46,7 +46,20 @@ const VIDEOS = [...srcDoc.querySelectorAll('video[data-autoplay]')].map((v) => {
   return { src: v.getAttribute('src'), poster: v.getAttribute('poster'), title: keys[0], desc: keys[1] };
 });
 
-const AUTHOR = { '@type': 'Person', '@id': `${SITE}#author`, name: 'Marko Lošić' };
+const PORTFOLIO = 'https://markolosic.github.io/';
+const INSTAGRAM = 'https://www.instagram.com/petlinkpetlink82/';
+const AUTHOR = {
+  '@type': 'Person',
+  '@id': `${SITE}#author`,
+  name: 'Marko Lošić',
+  url: PORTFOLIO,
+  image: `${SITE}assets/marko.webp`,
+  jobTitle: 'QA Engineer',
+  worksFor: { '@type': 'Organization', name: 'Bravo System' },
+  homeLocation: { '@type': 'Place', name: 'Banja Luka, Bosnia and Herzegovina' },
+  knowsAbout: ['Software testing', 'Test automation', 'Playwright', 'Maestro', 'Mobile app development'],
+  sameAs: [PORTFOLIO, 'https://www.linkedin.com/in/markolo%C5%A1i%C4%87/', 'https://github.com/MarkoLosic'],
+};
 
 // ---------------------------------------------------------------
 // SEO blok za <head>
@@ -74,7 +87,7 @@ function seoBlock(lang) {
         url,
         image: `${SITE}assets/logo.png`,
         installUrl: PLAY_URL,
-        sameAs: [PLAY_URL],
+        sameAs: [PLAY_URL, INSTAGRAM],
         author: { '@id': AUTHOR['@id'] },
         creator: { '@id': AUTHOR['@id'] },
         publisher: { '@id': AUTHOR['@id'] },
